@@ -76,4 +76,4 @@ Contributions are welcome! Please fork the repository and create a pull request 
 
 ## Contact
 
-For any questions or suggestions, please contact Kalp Patel at kalppatel2024@gmail.com.
+For any questions or suggestions, please contact Dhruvi Bhuva at dhruvibbhuva68@gmail.com.
